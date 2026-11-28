@@ -24,28 +24,30 @@ export function Products() {
                   className="object-contain"
                 />
               </div>
-              <span className="tag tag-current mt-7">Current / Live Product</span>
-              <h3 className="mt-4 font-display text-3xl font-extrabold sm:text-4xl">AI Supervisor</h3>
+              <h3 className="mt-7 font-display text-3xl font-extrabold sm:text-4xl">AI Supervisor</h3>
               <p className="mt-4 text-lg leading-8 text-steel-300">Real-time intelligence for production execution.</p>
             </Link>
           </Reveal>
 
           <Reveal className="min-w-0" delay={0.1}>
-            <Link href="/ai-teammates" aria-label="Explore AI Teammates" className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-accent">
+            <div>
               <div className="relative aspect-video overflow-hidden border border-line bg-muted">
-                <Image
-                  src="/ai-teammates-concept.png"
-                  alt="AI Teammates concept: a manufacturing engineer and a virtual AI colleague reviewing a machined component and engineering drawings."
-                  fill
-                  sizes="(min-width: 1280px) 600px, (min-width: 768px) 46vw, 92vw"
-                  className="object-cover"
-                />
-                <span className="absolute bottom-3 left-3 bg-surface/95 px-3 py-2 font-mono text-[10px] uppercase tracking-[0.2em] text-ink">Product concept</span>
+                <video
+                  className="h-full w-full object-cover"
+                  controls
+                  muted
+                  preload="metadata"
+                  poster="/videos/ai_teammates_poster.jpg"
+                  aria-label="AI Teammates demo video"
+                >
+                  <source src="/videos/AI_Teammate_Demo.mp4" type="video/mp4" />
+                </video>
               </div>
-              <span className="tag tag-future mt-7">In Development</span>
-              <h3 className="mt-4 font-display text-3xl font-extrabold sm:text-4xl">AI Teammates</h3>
-              <p className="mt-4 text-lg leading-8 text-steel-300">Copilot agents for factory engineers</p>
-            </Link>
+              <Link href="/ai-teammates" aria-label="Explore AI Teammates" className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-accent">
+                <h3 className="mt-7 font-display text-3xl font-extrabold sm:text-4xl">AI Teammates</h3>
+                <p className="mt-4 text-lg leading-8 text-steel-300">Copilot agents for factory engineers</p>
+              </Link>
+            </div>
           </Reveal>
         </div>
       </div>
