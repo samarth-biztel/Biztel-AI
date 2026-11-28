@@ -50,8 +50,7 @@ export default function AITeammatesPage() {
           <div className="absolute inset-0 grid-bg opacity-50" />
           <div className="container-x relative">
             <Reveal className="max-w-5xl">
-              <Chapter n="01" label="In development" />
-              <span className="tag tag-future mt-10">In development</span>
+              <Chapter n="01" label="AI Teammates" />
               <h1 className="mt-10 max-w-4xl font-display text-5xl font-black leading-[1.02] sm:text-6xl lg:text-7xl">
                 AI Teammates for Every Manufacturing Function
               </h1>
@@ -70,7 +69,7 @@ export default function AITeammatesPage() {
             <Reveal className="grid gap-10 lg:grid-cols-12 lg:items-end">
               <div className="lg:col-span-7">
                 <Chapter n="02" label="Roadmap" />
-                <h2 className="mt-8 heading-2">AI Teammates are in development.</h2>
+                <h2 className="mt-8 heading-2">AI Teammates for every factory role.</h2>
               </div>
               <p className="body-lg lg:col-span-5">
                 AI Supervisor is our current product for process monitoring and visual inspection at the station level.
@@ -82,8 +81,7 @@ export default function AITeammatesPage() {
                 <Reveal key={teammate.name} delay={(index % 3) * 0.06} className="h-full">
                   <article className={`h-full min-h-[280px] bg-muted p-8 lg:p-10 ${index % 3 !== 0 ? 'lg:border-l' : ''} ${index >= 3 ? 'border-t' : ''} ${index % 2 !== 0 ? 'md:border-l lg:border-l' : ''}`}>
                     <teammate.icon className="h-6 w-6 text-accent" strokeWidth={1.6} />
-                    <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.3em] text-steel-600">In development</p>
-                    <h3 className="mt-5 font-display text-2xl font-extrabold text-ink">{teammate.name}</h3>
+                    <h3 className="mt-8 font-display text-2xl font-extrabold text-ink">{teammate.name}</h3>
                     <blockquote className="mt-7 border-l-2 border-accent pl-5 text-lg italic leading-8 text-ink">
                       "{teammate.question}"
                     </blockquote>

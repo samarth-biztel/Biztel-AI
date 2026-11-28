@@ -76,15 +76,9 @@ No confidential Stellantis production video is used.
 
 ---
 
-## 🚧 Future / In Development
+## AI Teammates
 
-### AI Teammates
-
-AI Teammates are clearly labeled as:
-
-> **Future / In Development**
-
-They are not presented as currently deployed products.
+The AI Teammates page introduces potential manufacturing roles and example questions. It does not claim that every role-specific teammate is currently deployed.
 
 | Future AI Teammate | Example Question |
 |---|---|

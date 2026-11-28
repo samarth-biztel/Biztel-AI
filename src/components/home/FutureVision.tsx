@@ -15,10 +15,7 @@ export function FutureVision({ onNavigate }: { onNavigate?: (path: string) => vo
     <section id="future-vision" className="border-b border-line bg-muted text-ink">
       <div className="container-x grid gap-16 py-24 lg:grid-cols-12 lg:items-center lg:py-28">
         <Reveal className="lg:col-span-6">
-          <div className="flex flex-wrap items-center gap-x-10 gap-y-4">
-            <Chapter n="03" label="Roadmap" />
-            <span className="tag tag-future">In development</span>
-          </div>
+          <Chapter n="03" label="Roadmap" />
           <h2 className="mt-8 font-display text-4xl font-extrabold leading-none sm:text-5xl">AI Teammates for Manufacturing</h2>
           <p className="mt-7 font-mono text-[11px] uppercase tracking-[0.3em] text-accent">Factory Intelligence</p>
           <p className="mt-4 font-display text-xl font-bold text-ink">Role-aware assistance for factory teams</p>
