@@ -20,10 +20,10 @@ export function Products() {
                   controls
                   muted
                   preload="metadata"
-                  poster="/videos/tightening_poster.jpg"
-                  aria-label="AI Supervisor tightening process demo video"
+                  poster="/videos/ai_supervisor_poster.jpg"
+                  aria-label="AI Supervisor explanation video"
                 >
-                  <source src="/videos/tightening_process.mp4" type="video/mp4" />
+                  <source src="/videos/AI_Supervisor_Explanation_v6.mp4" type="video/mp4" />
                 </video>
               </div>
               <Link href="/products/ai-supervisor" aria-label="Explore AI Supervisor" className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-accent">
