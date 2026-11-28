@@ -96,7 +96,7 @@ export default function AITeammatesPage() {
           <div className="container-x flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
             <div>
               <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-steel-500">Current product</p>
-              <h2 className="mt-4 font-display text-3xl font-extrabold text-ink">AI Supervisor is available today.</h2>
+              <h2 className="mt-4 font-display text-3xl font-extrabold text-ink">AI Supervisor for production execution.</h2>
             </div>
             <button onClick={() => navigate('/products/ai-supervisor')} className="btn-secondary">
               Explore AI Supervisor <ArrowRight className="h-4 w-4" />

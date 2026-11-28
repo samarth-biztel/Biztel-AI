@@ -27,10 +27,7 @@ export function ProductPage({ onNavigate }: ProductPageProps) {
                 <ArrowLeft className="h-4 w-4" />
                 Back to home
               </button>
-              <div className="mb-6 flex flex-wrap items-center gap-3">
-                <span className="tag tag-current">Available today</span>
-                <span className="text-xs font-semibold uppercase tracking-[0.13em] text-steel-500">Station Intelligence</span>
-              </div>
+              <p className="mb-6 text-xs font-semibold uppercase tracking-[0.13em] text-steel-500">Station Intelligence</p>
               <h1 className="heading-1">AI Supervisor</h1>
               <p className="mt-7 max-w-2xl text-2xl font-semibold leading-9 text-ink">
                 Real-time intelligence for production execution.
