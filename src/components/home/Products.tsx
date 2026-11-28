@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { Reveal } from '@/components/ui/Reveal';
 
@@ -14,19 +13,24 @@ export function Products() {
 
         <div className="mt-12 grid gap-14 md:grid-cols-2 md:gap-8 lg:gap-12">
           <Reveal className="min-w-0">
-            <Link href="/products/ai-supervisor" aria-label="Explore AI Supervisor" className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-accent">
+            <div>
               <div className="relative aspect-video overflow-hidden border border-line bg-muted">
-                <Image
-                  src="/videos/tightening_poster.jpg"
-                  alt="AI Supervisor demo UI showing bolt tracking and the SOP compliance dashboard during tightening."
-                  fill
-                  sizes="(min-width: 1280px) 600px, (min-width: 768px) 46vw, 92vw"
-                  className="object-contain"
-                />
+                <video
+                  className="h-full w-full object-cover"
+                  controls
+                  muted
+                  preload="metadata"
+                  poster="/videos/tightening_poster.jpg"
+                  aria-label="AI Supervisor tightening process demo video"
+                >
+                  <source src="/videos/tightening_process.mp4" type="video/mp4" />
+                </video>
               </div>
-              <h3 className="mt-7 font-display text-3xl font-extrabold sm:text-4xl">AI Supervisor</h3>
-              <p className="mt-4 text-lg leading-8 text-steel-300">Real-time intelligence for production execution.</p>
-            </Link>
+              <Link href="/products/ai-supervisor" aria-label="Explore AI Supervisor" className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-accent">
+                <h3 className="mt-7 font-display text-3xl font-extrabold sm:text-4xl">AI Supervisor</h3>
+                <p className="mt-4 text-lg leading-8 text-steel-300">Real-time intelligence for production execution.</p>
+              </Link>
+            </div>
           </Reveal>
 
           <Reveal className="min-w-0" delay={0.1}>
