@@ -16,7 +16,7 @@ export function Hero({ onNavigate }: { onNavigate: (path: string) => void }) {
           className="motion-reveal w-full"
         >
           <h1 className="heading-1 max-w-[1040px] text-ink">
-            The intelligence layer for factory execution.
+            AI Systems for Manufacturing.
           </h1>
 
           <p className="mt-9 max-w-[700px] text-lg leading-8 text-steel-300 md:text-xl">
